@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>KanjiWorld</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Yuji+Mai&family=Yuji+Syuku&family=Yuji+Boku&family=Klee+One:wght@400;600&family=Shippori+Mincho:wght@500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="paper">
+    <canvas id="game"></canvas>
+    <div id="title-overlay" class="overlay visible">
+      <div class="title-ink">
+        <div class="title-kanji">漢字</div>
+        <div class="title-en">KanjiWorld</div>
+        <div class="title-sub">a quiet study of meaning</div>
+      </div>
+      <button id="start-btn">begin</button>
+    </div>
+    <div id="hint" class="hint"></div>
+    <div id="goal" class="goal"></div>
+    <div id="hud" class="hud">
+      <button class="hud-btn" id="reset-btn" title="reset level">↻</button>
+      <button class="hud-btn" id="skip-btn" title="next level">→</button>
+    </div>
+    <div id="ink-fade" class="ink-fade"></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
